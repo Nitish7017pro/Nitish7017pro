@@ -23,5 +23,5 @@ I build things that sit at the intersection of hardware and intelligence — fro
 
 ## 📫 Reach me
 
-- LinkedIn: [add your link here]
+- LinkedIn:Nitish Singh
 - Email: nitishsingh5175@gmail.com
